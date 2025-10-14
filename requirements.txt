@@ -1,0 +1,6 @@
+zeep
+requests
+requests-ntlm
+PyYAML
+lxml
+
