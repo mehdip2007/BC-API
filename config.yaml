@@ -10,14 +10,13 @@ endpoints:
           criteria: "*"
 
 # --------------------------------------------------------------------
-# TEMPLATE for adding another API endpoint later (copy/paste & edit):
-# - name: customers
-#   wsdl: "http://bc-app.snapp.net:7047/BC140/WS/TEST/Page/Customer?wsdl"
-#   default_call:
-#     operation: "ReadMultiple"
-#     setSize: 50
-#     filters:
-#       - field: "Name"
-#         criteria: "*"   # Use BC wildcards or specifics like 'A*'
-# --------------------------------------------------------------------
+  - name: customer_card
+    wsdl: "http://bc-app.snapp.net:7047/BC140/WS/TEST/Page/CustomerCard?wsdl"
+    default_call:
+      operation: "ReadMultiple"
+      setSize: 10
+      filters:
+        - field: "Name"
+          criteria: "*"   # Use BC wildcards or specifics like 'A*'
+  # --------------------------------------------------------------------
 

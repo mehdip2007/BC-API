@@ -7,14 +7,18 @@ from schema_extractor import extract_schema, print_schema_summary, save_schema_t
 
 # Operation registries
 from calls import sales_invoice as sales_invoice_calls
+from calls import customer_card as customer_card_calls
+
 
 REGISTRY = {
     "sales_invoice": {
         "ReadMultiple": sales_invoice_calls.read_multiple,
         "extract_keys": sales_invoice_calls.extract_keys_from_result,
-        # Add more ops if needed, e.g., "Read", "Create", "Update"
     },
-    # "customers": { ... }  # when you add a new file in calls/
+    "customer_card": {
+        "ReadMultiple": customer_card_calls.read_multiple,
+        "extract_keys": customer_card_calls.extract_keys_from_result,
+    }
 }
 
 
